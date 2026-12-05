@@ -2,23 +2,29 @@
 <html lang="en">
 
 <head>
-	<title>John Butts Portfolio</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>John (Jack) Butts | Software Developer Portfolio</title>
+	<meta name="description" content="Explore the software development and design portfolio of John (Jack) Butts, including games, web applications, data visualization, and enterprise software.">
 	<meta name="author" content="John Butts" />
-	<meta name="layout" content="main" />
-	<meta http-equiv="Expires" content="30" />
-	<link rel="shortcut icon" href="images/favicon.ico" />
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#2c3e50">
+	<link rel="canonical" href="https://dreameater.net/">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="John (Jack) Butts | Software Developer Portfolio">
+	<meta property="og:description" content="Explore the software development and design portfolio of John (Jack) Butts, including games, web applications, data visualization, and enterprise software.">
+	<meta property="og:url" content="https://dreameater.net/">
+	<meta name="twitter:card" content="summary">
+	<link rel="icon" href="images/favicon.ico">
 	<link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
 	<link href="css/freelancer.min.css" rel="stylesheet" type="text/css">
 	<link href="css/font-awesome.min.css" rel="stylesheet" type="text/css">
 	<link href="css/default.css" rel="stylesheet" type="text/css">
-	<script src="js/jquery.min.js"></script>
-	<script src="js/jquery-ui.min.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/ie10-viewport-bug-workaround.js"></script>
-	<script src="js/classie.js"></script>
-	<script src="js/freelancer.js"></script>
-	<script src="js/parallax.min.js"></script>
+	<script defer src="js/jquery.min.js"></script>
+	<script defer src="js/bootstrap.min.js"></script>
+	<script defer src="js/ie10-viewport-bug-workaround.js"></script>
+	<script defer src="js/classie.js"></script>
+	<script defer src="js/freelancer.js"></script>
+	<script defer src="js/parallax.min.js"></script>
 </head>
 
 <!--
@@ -31,14 +37,20 @@
 
 -->
 
-<body id="page-top" class="index">
-	<nav class="navbar transparent navbar-default navbar-fixed-top hidden-xs">
+<body class="index">
+	<a class="sr-only sr-only-focusable" href="#main-content">Skip to main content</a>
+	<nav class="navbar transparent navbar-default navbar-fixed-top" aria-label="Primary navigation">
 		<div class="container">
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-controls="bs-example-navbar-collapse-1" aria-expanded="false">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+			</div>
 			<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
 				<ul class="nav navbar-nav navbar-right">
-					<li class="hidden">
-						<a href="#page-top"></a>
-					</li>
 					<li class="page-scroll">
 						<a href="#portfolio">Portfolio</a>
 					</li>
@@ -52,50 +64,18 @@
 			</div>
 		</div>
 	</nav>
+	<main id="main-content">
 	<div class="parallax-container" data-natural-height="1080" data-natural-wider="1920" data-parallax="scroll" data-image-src="images/map5-min.jpg">
 		<header id="page-top">
 			<div class="container">
 				<div class="row">
-					<p class="justified">
-						<h4>John (Jack) Butts</h4>
-					</p>
-					<h1>Computer Science/Engineering</h1>
+					<h1 class="hero-name">John (Jack) Butts</h1>
+					<h2>Computer Science/Engineering</h2>
 				</div>
 			</div>
 		</header>
 	</div>
 	<section id="portfolio">
-		<div class="container-small">
-			<div class="row">
-				<div class="col-lg-12 text-center">
-					<h2>Recent projects</h2>
-					<hr>
-					<br>
-				</div>
-			</div>
-			<div class="row">
-					<div class="col-sm-3 portfolio-item">
-							<a href="#portfolioModal16" class="portfolio-link" data-toggle="modal">
-								<div class="caption">
-									<div class="caption-content">
-										<i class="fa fa-search-plus fa-3x"></i>
-									</div>
-								</div>
-								<img src="images/foodrobot-min.png" class="img-responsive" alt="">
-							</a>
-						</div>
-				<div class="col-sm-3 portfolio-item">
-					<a href="#portfolioModal15" class="portfolio-link" data-toggle="modal">
-						<div class="caption">
-							<div class="caption-content">
-								<i class="fa fa-search-plus fa-3x"></i>
-							</div>
-						</div>
-						<img src="images/thisisnotadrill-min.png" class="img-responsive" alt="">
-					</a>
-				</div>
-			</div>
-		</div>
 		<div class="container-small">
 			<div class="row">
 				<div class="col-lg-12 text-center">
@@ -112,7 +92,7 @@
 										<i class="fa fa-search-plus fa-3x"></i>
 									</div>
 								</div>
-								<img src="images/powerbi-min.png" class="img-responsive" alt="">
+								<img src="images/powerbi-min.png" class="img-responsive" alt="Power BI data visualization project preview" loading="lazy" decoding="async">
 							</a>
 						</div>
 				<div class="col-sm-3 portfolio-item">
@@ -122,7 +102,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/couchinprog-min.png" class="img-responsive" alt="">
+						<img src="images/couchinprog-min.png" class="img-responsive" alt="Senior capstone game project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -132,7 +112,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/maya-min.png" class="img-responsive" alt="">
+						<img src="images/maya-min.png" class="img-responsive" alt="Maya animation project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -142,7 +122,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/maya2017-min.png" class="img-responsive" alt="">
+						<img src="images/maya2017-min.png" class="img-responsive" alt="Second Maya animation project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -152,7 +132,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/supermario-min.png" class="img-responsive" alt="">
+						<img src="images/supermario-min.png" class="img-responsive" alt="Super Mario World game project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -162,7 +142,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/hammer-min.png" class="img-responsive" alt="">
+						<img src="images/hammer-min.png" class="img-responsive" alt="Zombie Escape game project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -172,7 +152,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/terminal-min.png" class="img-responsive" alt="">
+						<img src="images/terminal-min.png" class="img-responsive" alt="Custom shell project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -182,7 +162,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/discordskype-min.png" class="img-responsive" alt="">
+						<img src="images/discordskype-min.png" class="img-responsive" alt="Skype and Discord bot project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -192,7 +172,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/pokeball-min.png" class="img-responsive" alt="">
+						<img src="images/pokeball-min.png" class="img-responsive" alt="Pokemon game project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -202,7 +182,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/javalogo-min.png" class="img-responsive" alt="">
+						<img src="images/javalogo-min.png" class="img-responsive" alt="Java core interpreter project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -212,7 +192,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/android-min.png" class="img-responsive" alt="">
+						<img src="images/android-min.png" class="img-responsive" alt="Android chatroom application project preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -222,7 +202,7 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/unitysymbol-min.png" class="img-responsive" alt="">
+						<img src="images/unitysymbol-min.png" class="img-responsive" alt="Unity course projects preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 				<div class="col-sm-3 portfolio-item">
@@ -232,14 +212,14 @@
 								<i class="fa fa-search-plus fa-3x"></i>
 							</div>
 						</div>
-						<img src="images/webgl-logo-min.png" class="img-responsive" alt="">
+						<img src="images/webgl-logo-min.png" class="img-responsive" alt="WebGL course projects preview" loading="lazy" decoding="async">
 					</a>
 				</div>
 			</div>
 		</div>
 	</section>
 	<div class="parallax-container" data-natural-height="1080" data-natural-wider="1920" data-parallax="scroll" data-image-src="capstone/couchpartyracing-min.png">
-		<header id="page-top">
+		<header aria-hidden="true">
 			<div class="container"></div>
 		</header>
 	</div>
@@ -267,7 +247,7 @@
 					<h3>Education</h3>
 					<div style="width:120px;float:left;">
 						<br>
-						<img src="images/osu-min.png" align="left" valign="middle" />
+						<img src="images/osu-min.png" alt="The Ohio State University logo" loading="lazy" decoding="async">
 					</div>
 					<div style="margin-left:120px;">
 						<p>I studied
@@ -278,9 +258,8 @@
 					</div>
 				</div>
 				<br>
-				<h3>Technologies
-					<img src="images/skills-min.png" align="right" valign="middle" />
-				</h3>
+				<h3>Technologies</h3>
+				<img src="images/skills-min.png" alt="Skills overview infographic" align="right" loading="lazy" decoding="async">
 				<p>
 					C#, Java, X++, SQL, HTML5, Javascript, Typescript, Node.js, WebGL
 				</p>
@@ -300,7 +279,7 @@
 		</div>
 	</section>
 	<div class="parallax-container" data-natural-height="1080" data-natural-wider="1920" data-parallax="scroll" data-image-src="images/sackboy-min.png">
-		<header id="page-top">
+		<header aria-hidden="true">
 			<div class="container"></div>
 		</header>
 	</div>
@@ -338,16 +317,19 @@
 			</div>
 		</div>
 	</section>
+	</main>
 	<footer class="text-center">
 		<div class="footer-above">
 			<div class="container">
 				<div class="row">
-					<div class="footer-col col-md-4">
+					<div class="footer-col col-md-12">
 						<h3>School and Major</h3>
 						<p>The Ohio State University</p>
 						<p>Computer Science and Engineering</p>
-					</div>
-					<div class="footer-col col-md-4">
+						<a class="footer-github-link" href="https://github.com/butts" target="_blank" rel="noopener noreferrer">
+							<i class="fa fa-github" aria-hidden="true"></i>
+							<span>GitHub</span>
+						</a>
 					</div>
 				</div>
 			</div>
@@ -384,16 +366,16 @@
 								</ol>
 								<div class="carousel-inner" role="listbox">
 									<div class="item active">
-										<img src="images/Mario1-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/Mario1-min.png" class="img-responsive img-centered" alt="Super Mario World gameplay screenshot 1" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/Mario2-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/Mario2-min.png" class="img-responsive img-centered" alt="Super Mario World gameplay screenshot 2" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/Mario3-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/Mario3-min.png" class="img-responsive img-centered" alt="Super Mario World gameplay screenshot 3" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/Mario4-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/Mario4-min.png" class="img-responsive img-centered" alt="Super Mario World gameplay screenshot 4" loading="lazy" decoding="async">
 									</div>
 								</div>
 								<a class="left carousel-control" href="#Carousel1" role="button" data-slide="prev">
@@ -425,11 +407,11 @@
 								</ul>
 							</p>
 							<br>
-							<iframe width="100%" height="400" src="https://www.youtube.com/embed/M0ZeaNOAD7w" frameborder="0" allowfullscreen></iframe>
+							<iframe width="100%" height="400" src="https://www.youtube.com/embed/M0ZeaNOAD7w" frameborder="0" allowfullscreen loading="lazy" title="Super Mario World game demonstration"></iframe>
 							<ul class="list-inline item-details">
 								<li>Class:
 									<strong>
-										<a target="_blank" href="http://coe-portal.cse.ohio-state.edu/pdf-exports/CSE/CSE-3902.pdf">CSE 3902</a>
+										<a target="_blank" rel="noopener noreferrer" href="http://coe-portal.cse.ohio-state.edu/pdf-exports/CSE/CSE-3902.pdf">CSE 3902</a>
 									</strong>
 								</li>
 								<li>Date:
@@ -440,10 +422,10 @@
 								</li>
 								<li>
 									<strong>
-										<a target="_blank" href="https://github.com/buttsj/c-sharp-mario">Source Code</a>
+										<a target="_blank" rel="noopener noreferrer" href="https://github.com/buttsj/c-sharp-mario">Source Code</a>
 									</strong> and
 									<strong>
-										<a target="_blank" href="https://www.dropbox.com/s/32x5cr0m4ocuxo0/MarioInC%23.zip?dl=0">Demo (26.20mb)</a>
+										<a target="_blank" rel="noopener noreferrer" href="https://www.dropbox.com/s/32x5cr0m4ocuxo0/MarioInC%23.zip?dl=0">Demo (26.20mb)</a>
 									</strong>
 								</li>
 							</ul>
@@ -479,19 +461,19 @@
 								</ol>
 								<div class="carousel-inner" role="listbox">
 									<div class="item active">
-										<img src="images/map1-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/map1-min.png" class="img-responsive img-centered" alt="Zombie Escape map screenshot 1" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/map2-min.jpg" class="img-responsive img-centered" alt="">
+										<img src="images/map2-min.jpg" class="img-responsive img-centered" alt="Zombie Escape map screenshot 2" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/map3-min.jpg" class="img-responsive img-centered" alt="">
+										<img src="images/map3-min.jpg" class="img-responsive img-centered" alt="Zombie Escape map screenshot 3" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/map4-min.jpg" class="img-responsive img-centered" alt="">
+										<img src="images/map4-min.jpg" class="img-responsive img-centered" alt="Zombie Escape map screenshot 4" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/map5-min.jpg" class="img-responsive img-centered" alt="">
+										<img src="images/map5-min.jpg" class="img-responsive img-centered" alt="Zombie Escape map screenshot 5" loading="lazy" decoding="async">
 									</div>
 								</div>
 								<a class="left carousel-control" href="#Carousel2" role="button" data-slide="prev">
@@ -536,7 +518,7 @@
 								</li>
 								<li>
 									<strong>
-										<a target="_blank" href="http://gamebanana.com/maps/172357">Check out map here</a>
+										<a target="_blank" rel="noopener noreferrer" href="http://gamebanana.com/maps/172357">Check out map here</a>
 								</li>
 							</ul>
 							<button type="button" class="btn btn-default" data-dismiss="modal">
@@ -568,10 +550,10 @@
 								</ol>
 								<div class="carousel-inner" role="listbox">
 									<div class="item active">
-										<img src="images/Shell1-min.PNG" class="img-responsive img-centered" alt="">
+										<img src="images/Shell1-min.PNG" class="img-responsive img-centered" alt="Custom shell terminal screenshot 1" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/Shell2-min.PNG" class="img-responsive img-centered" alt="">
+										<img src="images/Shell2-min.PNG" class="img-responsive img-centered" alt="Custom shell terminal screenshot 2" loading="lazy" decoding="async">
 									</div>
 								</div>
 								<a class="left carousel-control" href="#Carousel3" role="button" data-slide="prev">
@@ -602,7 +584,7 @@
 							<ul class="list-inline item-details">
 								<li>Class:
 									<strong>
-										<a target="_blank" href="http://coe-portal.cse.ohio-state.edu/pdf-exports/CSE/CSE-2431.pdf">CSE 2431</a>
+										<a target="_blank" rel="noopener noreferrer" href="http://coe-portal.cse.ohio-state.edu/pdf-exports/CSE/CSE-2431.pdf">CSE 2431</a>
 									</strong>
 								</li>
 								<li>Software used:
@@ -644,10 +626,10 @@
 								</ol>
 								<div class="carousel-inner" role="listbox">
 									<div class="item active">
-										<img src="images/skypebot-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/skypebot-min.png" class="img-responsive img-centered" alt="Skype bot conversation screenshot" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/discordbot-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/discordbot-min.png" class="img-responsive img-centered" alt="Discord bot conversation screenshot" loading="lazy" decoding="async">
 									</div>
 								</div>
 								<a class="left carousel-control" href="#Carousel4" role="button" data-slide="prev">
@@ -681,10 +663,10 @@
 							<ul class="list-inline item-details">
 								<li>Source Code:
 									<strong>
-										<a target="_blank" href="https://github.com/buttsj/DiscordBotConsole">Discord Bot</a>
+										<a target="_blank" rel="noopener noreferrer" href="https://github.com/buttsj/DiscordBotConsole">Discord Bot</a>
 									</strong> and
 									<strong>
-										<a target="_blank" href="https://github.com/buttsj/SkypeBot">Skype Bot</a>
+										<a target="_blank" rel="noopener noreferrer" href="https://github.com/buttsj/SkypeBot">Skype Bot</a>
 									</strong>
 								</li>
 								<li>Software used:
@@ -728,16 +710,16 @@
 								</ol>
 								<div class="carousel-inner" role="listbox">
 									<div class="item active">
-										<img src="images/pokemon1-min.PNG" class="img-responsive img-centered" alt="">
+										<img src="images/pokemon1-min.PNG" class="img-responsive img-centered" alt="Pokemon game screenshot 1" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/pokemon2-min.PNG" class="img-responsive img-centered" alt="">
+										<img src="images/pokemon2-min.PNG" class="img-responsive img-centered" alt="Pokemon game screenshot 2" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/pokemon3-min.PNG" class="img-responsive img-centered" alt="">
+										<img src="images/pokemon3-min.PNG" class="img-responsive img-centered" alt="Pokemon game screenshot 3" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/pokemon4-min.PNG" class="img-responsive img-centered" alt="">
+										<img src="images/pokemon4-min.PNG" class="img-responsive img-centered" alt="Pokemon game screenshot 4" loading="lazy" decoding="async">
 									</div>
 								</div>
 								<a class="left carousel-control" href="#Carousel5" role="button" data-slide="prev">
@@ -768,15 +750,15 @@
 								</ul>
 							</p>
 							<br>
-							<iframe width="100%" height="400" src="https://www.youtube.com/embed/3-XHd3UJ_OY" frameborder="0" allowfullscreen></iframe>
+							<iframe width="100%" height="400" src="https://www.youtube.com/embed/3-XHd3UJ_OY" frameborder="0" allowfullscreen loading="lazy" title="Pokemon game demonstration"></iframe>
 							<ul class="list-inline item-details">
 								<li>
 									<strong>
-										<a target="_blank" href="https://github.com/buttsj/c-sharp-pokemon">Source Code</a>
+										<a target="_blank" rel="noopener noreferrer" href="https://github.com/buttsj/c-sharp-pokemon">Source Code</a>
 									</strong>
 									and
 									<strong>
-										<a target="_blank" href="https://www.dropbox.com/s/xo42xr5l2a99rqd/PokemonInC%23.zip?dl=0">Demo (1.01mb)</a>
+										<a target="_blank" rel="noopener noreferrer" href="https://www.dropbox.com/s/xo42xr5l2a99rqd/PokemonInC%23.zip?dl=0">Demo (1.01mb)</a>
 									</strong>
 								</li>
 								<li>Software used:
@@ -811,7 +793,7 @@
 						<div class="modal-body">
 							<h2>Core Interpreter written in Java</h2>
 							<hr class="customHR">
-							<img src="images/interInput-min.PNG" class="img-responsive img-centered" alt="">
+							<img src="images/interInput-min.PNG" class="img-responsive img-centered" alt="Java core interpreter input and output screenshot" loading="lazy" decoding="async">
 							<h3>Project Description:</h3>
 							<p>Created for my Principles of Programming Languages course. This was an interpreter for the "Core" programming language,
 								written in Java. Used a tokenizer to build translatable tokens for Core, and could pretty-print any code provided
@@ -865,8 +847,8 @@
 						<div class="modal-body">
 							<h2>Android Studio: Chatroom App</h2>
 							<hr class="customHR">
-							<img src="images/Lobby_Screen3-min.png" class="img-responsive img-centered" alt="">
-							<img src="images/StoryCardsFinalized-min.png" class="img-responsive img-centered" alt="">
+							<img src="images/Lobby_Screen3-min.png" class="img-responsive img-centered" alt="Android chatroom application lobby screen" loading="lazy" decoding="async">
+							<img src="images/StoryCardsFinalized-min.png" class="img-responsive img-centered" alt="Android chatroom application story cards" loading="lazy" decoding="async">
 							<h3>Project Description:</h3>
 							<p>An anonymous chatroom Android app called "Room", that was created for my Mobile Applications course. Allowed communication
 								between users within a set radius, which were buildings at Ohio State.</p>
@@ -892,7 +874,7 @@
 							<ul class="list-inline item-details">
 								<li>
 									<strong>
-										<a target="_blank" href="https://github.com/buttsj/ChatroomProject">Source Code</a>
+										<a target="_blank" rel="noopener noreferrer" href="https://github.com/buttsj/ChatroomProject">Source Code</a>
 									</strong>
 								</li>
 								<li>Software used:
@@ -927,21 +909,21 @@
 						<div class="modal-body">
 							<h2>Unity3D Course Projects</h2>
 							<hr class="customHR">
-							<iframe width="100%" height="400" src="https://www.youtube.com/embed/CM0idz8RF_I" frameborder="0" allowfullscreen></iframe>
+							<iframe width="100%" height="400" src="https://www.youtube.com/embed/CM0idz8RF_I" frameborder="0" allowfullscreen loading="lazy" title="Unity course project video 1"></iframe>
 							<p>Lab 01 focused on learning the basic functions in Unity, including transformations and building scenes.</p>
-							<iframe width="100%" height="400" src="https://www.youtube.com/embed/UB0LgBGUMYc" frameborder="0" allowfullscreen></iframe>
+							<iframe width="100%" height="400" src="https://www.youtube.com/embed/UB0LgBGUMYc" frameborder="0" allowfullscreen loading="lazy" title="Unity course project video 2"></iframe>
 							<p>Lab 02 introduced rigid bodies and how to simulate these in Unity. This lab taught the formulas for performing rigid
 								body operations on a Bunny model.</p>
-							<iframe width="100%" height="400" src="https://www.youtube.com/embed/CHkI_U0QCQA" frameborder="0" allowfullscreen></iframe>
+							<iframe width="100%" height="400" src="https://www.youtube.com/embed/CHkI_U0QCQA" frameborder="0" allowfullscreen loading="lazy" title="Unity course project video 3"></iframe>
 							<p>Lab 03 worked with explicit and implicit mass-spring systems to simulate cloth and how objects interact with it.</p>
-							<iframe width="100%" height="400" src="https://www.youtube.com/embed/lmr6KqkRgCo" frameborder="0" allowfullscreen></iframe>
+							<iframe width="100%" height="400" src="https://www.youtube.com/embed/lmr6KqkRgCo" frameborder="0" allowfullscreen loading="lazy" title="Unity course project video 4"></iframe>
 							<p>Lab 04 was a simple shallow wave simulator on a water surface. For extra work, I implemented a block that reflected
 								waves.
 							</p>
-							<iframe width="100%" height="400" src="https://www.youtube.com/embed/oc0lVGZcLaM" frameborder="0" allowfullscreen></iframe>
+							<iframe width="100%" height="400" src="https://www.youtube.com/embed/oc0lVGZcLaM" frameborder="0" allowfullscreen loading="lazy" title="Unity course project video 5"></iframe>
 							<p>Lab 05 taught how Unity deals with animations, specifically on a human character. This included running, jumping,
 								and many more animations.</p>
-							<iframe width="100%" height="400" src="https://www.youtube.com/embed/PEGGQ8z7rIU" frameborder="0" allowfullscreen></iframe>
+							<iframe width="100%" height="400" src="https://www.youtube.com/embed/PEGGQ8z7rIU" frameborder="0" allowfullscreen loading="lazy" title="Unity course project video 6"></iframe>
 							<p>Finally, the final project was to take any techniques learned in the course and implement them in a personal game.</p>
 							<br>
 							<p>I chose to create a Table-Top Simulator, and in it I made the board game
@@ -982,41 +964,41 @@
 							<br>
 							<p>Click each header to view a demo</p>
 							<br>
-							<a target="_blank" href="webgl/lab02.html">
+							<a target="_blank" rel="noopener noreferrer" href="webgl/lab02.html">
 								<h3>
 									<u>
 										<i>Version 1: 2D Animation</i>
 									</u>
 								</h3>
 							</a>
-							<img src="images/claw_1-min.png" class="img-responsive img-centered" alt="">
+							<img src="images/claw_1-min.png" class="img-responsive img-centered" alt="WebGL course project 1 screenshot" loading="lazy" decoding="async">
 							<br>
-							<a target="_blank" href="webgl/lab03.html">
+							<a target="_blank" rel="noopener noreferrer" href="webgl/lab03.html">
 								<h3>
 									<u>
 										<i>Version 2: 3D Animation</i>
 									</u>
 								</h3>
 							</a>
-							<img src="images/claw_2-min.png" class="img-responsive img-centered" alt="">
+							<img src="images/claw_2-min.png" class="img-responsive img-centered" alt="WebGL course project 2 screenshot" loading="lazy" decoding="async">
 							<br>
-							<a target="_blank" href="webgl/lab04.html">
+							<a target="_blank" rel="noopener noreferrer" href="webgl/lab04.html">
 								<h3>
 									<u>
 										<i>Version 3: 3D Animation + Lighting</i>
 									</u>
 								</h3>
 							</a>
-							<img src="images/claw_3-min.png" class="img-responsive img-centered" alt="">
+							<img src="images/claw_3-min.png" class="img-responsive img-centered" alt="WebGL course project 3 screenshot" loading="lazy" decoding="async">
 							<br>
-							<a target="_blank" href="webgl/lab05.html">
+							<a target="_blank" rel="noopener noreferrer" href="webgl/lab05.html">
 								<h3>
 									<u>
 										<i>Version 4: Texture + Transparency</i>
 									</u>
 								</h3>
 							</a>
-							<img src="images/claw_4_new-mintwice.png" class="img-responsive img-centered" alt="">
+							<img src="images/claw_4_new-mintwice.png" class="img-responsive img-centered" alt="WebGL course project 4 screenshot" loading="lazy" decoding="async">
 							<br>
 							<ul class="list-inline item-details">
 								<li>Tools used:
@@ -1052,11 +1034,11 @@
 							<h2>Maya Animation 1</h2>
 							<hr class="customHR">
 							<p>Simple Structure and Motion</p>
-							<img src="images/bop_it.gif" class="img-responsive img-centered" alt="">
+							<img src="images/bop_it.gif" class="img-responsive img-centered" alt="Maya animation of a Bop It toy" loading="lazy" decoding="async">
 							<p>Figure Exploring an Environment</p>
-							<img src="images/donkey_kong-min.png" class="img-responsive img-centered" alt="">
+							<img src="images/donkey_kong-min.png" class="img-responsive img-centered" alt="Maya Donkey Kong animation render" loading="lazy" decoding="async">
 							<p>Construction and Exploration of an Environment</p>
-							<iframe src="https://www.youtube.com/embed/4ssBpMfG0dk" width="100%" height="400" frameborder="1" allowfullscreen></iframe>
+							<iframe src="https://www.youtube.com/embed/4ssBpMfG0dk" width="100%" height="400" frameborder="1" allowfullscreen loading="lazy" title="Maya animation 1 video"></iframe>
 							<br>
 							<blockquote>
 								<p>Simple environment that was transformed by excellent attention to modeling and texturing detail, tasteful animation
@@ -1103,15 +1085,15 @@
 							<hr class="customHR">
 							<br>
 							<p>Still life/Sculptural composition</p>
-							<iframe src="https://www.youtube.com/embed/5Jm-YyYA-0o" width="100%" height="400" frameborder="1" allowfullscreen></iframe>
+							<iframe src="https://www.youtube.com/embed/5Jm-YyYA-0o" width="100%" height="400" frameborder="1" allowfullscreen loading="lazy" title="Maya animation 2 video 1"></iframe>
 							<br>
 							<br>
 							<p>Model and animate organic forms in sync with soundtrack</p>
-							<iframe src="https://www.youtube.com/embed/XKX8gH7BeYc" width="100%" height="400" frameborder="1" allowfullscreen></iframe>
+							<iframe src="https://www.youtube.com/embed/XKX8gH7BeYc" width="100%" height="400" frameborder="1" allowfullscreen loading="lazy" title="Maya animation 2 video 2"></iframe>
 							<br>
 							<br>
 							<p>Final Project - open-ended proposals</p>
-							<iframe src="https://www.youtube.com/embed/Zrr60I3fFbI" width="100%" height="400" frameborder="1" allowfullscreen></iframe>
+							<iframe src="https://www.youtube.com/embed/Zrr60I3fFbI" width="100%" height="400" frameborder="1" allowfullscreen loading="lazy" title="Maya animation 2 video 3"></iframe>
 							<p>My final project was an experiment using Maya expressions to control a field of 2500 cubes. At various time intervals
 								the cubes are manipulated by their scale. The shader is a ramp that gives an "earthy" layer appearance to the hillscape.
 								The sounds were found royalty-free and synced with the movement of the landscape.
@@ -1150,15 +1132,15 @@
 						<div class="modal-body">
 							<h2>Computer Science & Engineering Senior Capstone</h2>
 							<hr class="customHR">
-							<img src="images/couch-min.png" class="img-responsive img-centered" alt="">
+							<img src="images/couch-min.png" class="img-responsive img-centered" alt="Couch Party Racing game artwork" loading="lazy" decoding="async">
 							<p>Awards Won:</p>
 							<table align="center">
 								<tr>
 									<td>
-										<img src="images/laurel01-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/laurel01-min.png" class="img-responsive img-centered" alt="Senior capstone award emblem 1" loading="lazy" decoding="async">
 									</td>
 									<td>
-										<img src="images/laurel02-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/laurel02-min.png" class="img-responsive img-centered" alt="Senior capstone award emblem 2" loading="lazy" decoding="async">
 									</td>
 								</tr>
 							</table>
@@ -1171,13 +1153,13 @@
 								</ol>
 								<div class="carousel-inner" role="listbox">
 									<div class="item active">
-										<img src="images/capstone2-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/capstone2-min.png" class="img-responsive img-centered" alt="Couch Party Racing game screenshot 1" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/capstone1-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/capstone1-min.png" class="img-responsive img-centered" alt="Couch Party Racing game screenshot 2" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/capstone3-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/capstone3-min.png" class="img-responsive img-centered" alt="Couch Party Racing game screenshot 3" loading="lazy" decoding="async">
 									</div>
 								</div>
 								<a class="left carousel-control" href="#Carousel6" role="button" data-slide="prev">
@@ -1191,11 +1173,11 @@
 							</div>
 							<br>
 							<p>Official Game Trailer:</p>
-							<iframe src="https://www.youtube.com/embed/NQkP5Il3Wc0" width="100%" height="400" frameborder="1" allowfullscreen></iframe>
+							<iframe src="https://www.youtube.com/embed/NQkP5Il3Wc0" width="100%" height="400" frameborder="1" allowfullscreen loading="lazy" title="Senior capstone game demo"></iframe>
 							<br>
 							<br>
 							<p>Learn more on itch.io:</p>
-							<iframe frameborder="0" src="https://itch.io/embed/132867?link_color=000000" width="552" height="167"></iframe>
+							<iframe frameborder="0" src="https://itch.io/embed/132867?link_color=000000" width="552" height="167" loading="lazy" title="Couch Party Racing game on itch.io"></iframe>
 							<br>
 							<ul class="list-inline item-details">
 								<li>Tools used:
@@ -1240,13 +1222,13 @@
 								</ol>
 								<div class="carousel-inner" role="listbox">
 									<div class="item active">
-										<img src="images/pbi_screenshot1-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/pbi_screenshot1-min.png" class="img-responsive img-centered" alt="Power BI Globe Data Bars visualization screenshot 1" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/pbi_screenshot2-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/pbi_screenshot2-min.png" class="img-responsive img-centered" alt="Power BI Globe Data Bars visualization screenshot 2" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/pbi_screenshot3-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/pbi_screenshot3-min.png" class="img-responsive img-centered" alt="Power BI Globe Data Bars visualization screenshot 3" loading="lazy" decoding="async">
 									</div>
 								</div>
 								<a class="left carousel-control" href="#Carousel7" role="button" data-slide="prev">
@@ -1268,13 +1250,13 @@
 								</ol>
 								<div class="carousel-inner" role="listbox">
 									<div class="item active">
-										<img src="images/bubbles0-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/bubbles0-min.png" class="img-responsive img-centered" alt="Power BI Chat Bubbles visualization screenshot 1" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/bubbles1-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/bubbles1-min.png" class="img-responsive img-centered" alt="Power BI Chat Bubbles visualization screenshot 2" loading="lazy" decoding="async">
 									</div>
 									<div class="item">
-										<img src="images/bubbles2-min.png" class="img-responsive img-centered" alt="">
+										<img src="images/bubbles2-min.png" class="img-responsive img-centered" alt="Power BI Chat Bubbles visualization screenshot 3" loading="lazy" decoding="async">
 									</div>
 								</div>
 								<a class="left carousel-control" href="#Carousel8" role="button" data-slide="prev">
@@ -1289,15 +1271,15 @@
 							<br>
 							<p>See in the Microsoft Store:</p>
 							<strong>
-								<a target="_blank" href="https://appsource.microsoft.com/en-us/product/power-bi-visuals/WA104381344">Globe Data Bars</a>
+								<a target="_blank" rel="noopener noreferrer" href="https://appsource.microsoft.com/en-us/product/power-bi-visuals/WA104381344">Globe Data Bars</a>
 								<br>
-								<a target="_blank" href="">Chat Bubbles (link coming soon)</a>
+								<span>Chat Bubbles (link coming soon)</span>
 							</strong>
 							<p>Learn more on GitHub:</p>
 							<strong>
-								<a target="_blank" href="https://github.com/buttsj/pbi-globalization">Globe Data Bars Source Code</a>
+								<a target="_blank" rel="noopener noreferrer" href="https://github.com/buttsj/pbi-globalization">Globe Data Bars Source Code</a>
 								<br>
-								<a target="_blank" href="https://github.com/buttsj/pbi-bubbles">Chat Bubbles Source Code</a>
+								<a target="_blank" rel="noopener noreferrer" href="https://github.com/buttsj/pbi-bubbles">Chat Bubbles Source Code</a>
 							</strong>
 							<br>
 							<ul class="list-inline item-details">
@@ -1319,128 +1301,40 @@
 			</div>
 		</div>
 	</div>
-	<div class="portfolio-modal modal fade" id="portfolioModal15" tabindex="-1" role="dialog" aria-hidden="true">
-			<div class="modal-content">
-				<div class="close-modal" data-dismiss="modal">
-					<div class="lr">
-						<div class="rl">
-						</div>
-					</div>
-				</div>
-				<div class="container">
-					<div class="row">
-						<div class="col-lg-8 col-lg-offset-2">
-							<div class="modal-body">
-								<h2>This is Not a Drill</h2>
-								<hr class="customHR">
-								<br>
-								<p>Game progress videos:</p>
-								<iframe src="https://www.youtube.com/embed/Nt60U38y84c" width="100%" height="400" frameborder="1" allowfullscreen></iframe>
-								<br>
-								<iframe src="https://www.youtube.com/embed/eucD0DJJ5RU" width="100%" height="400" frameborder="1" allowfullscreen></iframe>
-								<br>
-								<iframe src="https://www.youtube.com/embed/BLFPN9sFjiM" width="100%" height="400" frameborder="1" allowfullscreen></iframe>
-								<br>
-								<ul class="list-inline item-details">
-									<li>Tools used:
-										<strong>Monogame, Visual Studio 2019, Aseprite (pixel art editor)</strong>
-									</li>
-									<li>Date:
-										<strong>Winter 2018 - Ongoing</strong>
-									</li>
-									<li>Skill area(s):
-										<strong>Game development, Graphic design</strong>
-									</li>
-								</ul>
-								<button type="button" class="btn btn-default" data-dismiss="modal">
-									<i class="fa fa-times"></i> Close</button>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="portfolio-modal modal fade" id="portfolioModal16" tabindex="-1" role="dialog" aria-hidden="true">
-				<div class="modal-content">
-					<div class="close-modal" data-dismiss="modal">
-						<div class="lr">
-							<div class="rl">
-							</div>
-						</div>
-					</div>
-					<div class="container">
-						<div class="row">
-							<div class="col-lg-8 col-lg-offset-2">
-								<div class="modal-body">
-									<h2>Westerville Food Robot</h2>
-									<hr class="customHR">
-									<br>
-									<div id="Carousel9" class="carousel slide" data-ride="carousel" data-interval="false">
-										<ol class="carousel-indicators">
-											<li data-target="#Carousel9" data-slide-to="0" class="active"></li>
-											<li data-target="#Carousel9" data-slide-to="1"></li>
-											<li data-target="#Carousel9" data-slide-to="2"></li>
-										</ol>
-										<div class="carousel-inner" role="listbox">
-											<div class="item active">
-												<img src="images/food-bot-min.png" class="img-responsive img-centered" alt="">
-											</div>
-											<div class="item">
-												<img src="images/food-bot2-min.png" class="img-responsive img-centered" alt="">
-											</div>
-											<div class="item">
-												<img src="images/food-bot3-min.png" class="img-responsive img-centered" alt="">
-											</div>
-										</div>
-										<a class="left carousel-control" href="#Carousel9" role="button" data-slide="prev">
-											<span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-											<span class="sr-only">Previous</span>
-										</a>
-										<a class="right carousel-control" href="#Carousel9" role="button" data-slide="next">
-											<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-											<span class="sr-only">Next</span>
-										</a>
-									</div>
-									<br>
-									<p>A Microsoft Teams chat bot that allows team members to ask it for a food via the command
-										'Find Food'. The bot will send a web request to the Google Places API and find a random
-										food location within the Westerville OH area. It also returns an appropriate food icon and
-										star rating.
-									</p>
-									<br>
-									<p>If a user wishes to learn more about the restaurant, there is a link to open it in Google.</p>
-									<br>
-									<p>The application is hosted on Azure, so any changes that are committed to GitHub will automatically
-										sync.
-									</p>
-									<br>
-									<p>Learn more on GitHub:</p>
-									<strong>
-										<a target="_blank" href="https://github.com/buttsj/teams-westerville-food-bot">Food Bot Source Code</a>
-									</strong>
-									<br>
-									<ul class="list-inline item-details">
-										<li>Tools used:
-											<strong>Visual Studio 2019, Microsoft Teams, Azure, Google Places API, Microsoft Web App Bot, App Service, Adaptive Cards</strong>
-										</li>
-										<li>Date:
-											<strong>Winter 2019</strong>
-										</li>
-										<li>Skill area(s):
-											<strong>Web app development, Web APIs, Graphic design</strong>
-										</li>
-									</ul>
-									<button type="button" class="btn btn-default" data-dismiss="modal">
-										<i class="fa fa-times"></i> Close</button>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-	<script type="text/javascript">
-		$(function () {
-			$('[data-toggle="tooltip"]').tooltip()
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			window.jQuery('[data-toggle="tooltip"]').tooltip();
+			window.jQuery('[data-parallax="scroll"]').parallax();
+
+			var navigation = document.querySelector(".navbar.transparent .navbar-nav");
+			if (navigation) {
+				var updateNavHighlight = function () {
+					var activeLink = navigation.querySelector("li.active > a");
+					var firstSection = document.querySelector("#portfolio");
+					if (!activeLink && firstSection && window.pageYOffset < firstSection.offsetTop) {
+						activeLink = navigation.querySelector('a[href="#portfolio"]');
+					}
+					if (!activeLink) {
+						return;
+					}
+
+					var navBounds = navigation.getBoundingClientRect();
+					var linkBounds = activeLink.getBoundingClientRect();
+					navigation.style.setProperty("--nav-highlight-x", (linkBounds.left - navBounds.left) + "px");
+					navigation.style.setProperty("--nav-highlight-width", linkBounds.width + "px");
+					navigation.style.setProperty("--nav-highlight-y", (linkBounds.top - navBounds.top + 4) + "px");
+					navigation.style.setProperty("--nav-highlight-height", Math.max(0, linkBounds.height - 8) + "px");
+					navigation.classList.add("has-nav-highlight");
+				};
+
+				window.jQuery(navigation).on("activate.bs.scrollspy", "li", function () {
+					window.requestAnimationFrame(updateNavHighlight);
+				});
+				window.jQuery(navigation).closest(".navbar-collapse").on("shown.bs.collapse", updateNavHighlight);
+				window.addEventListener("resize", updateNavHighlight);
+				window.addEventListener("load", updateNavHighlight);
+				updateNavHighlight();
+			}
 		});
 	</script>
 </body>
