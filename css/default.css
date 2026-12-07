@@ -885,6 +885,14 @@ footer .footer-below {
     }
 }
 
+@media (hover: none) {
+    .parallax-container {
+        background-position: center calc(50% + var(--parallax-offset, 0px));
+        background-repeat: no-repeat;
+        background-size: auto calc(100% + 96px);
+    }
+}
+
 @media (max-width: 420px) {
     #portfolio .portfolio-item .portfolio-link {
         min-height: 148px;
