@@ -1372,6 +1372,29 @@
 			window.jQuery('[data-toggle="tooltip"]').tooltip();
 			window.jQuery('[data-parallax="scroll"]').parallax();
 
+			var portfolioLinks = document.querySelectorAll("#portfolio .portfolio-item .portfolio-link");
+			if (window.matchMedia("(hover: none)").matches) {
+				portfolioLinks.forEach(function (link) {
+					link.addEventListener("click", function (event) {
+						if (event.detail === 0) {
+							return;
+						}
+
+						if (link.classList.contains("is-revealed")) {
+							link.classList.remove("is-revealed");
+							return;
+						}
+
+						event.preventDefault();
+						event.stopPropagation();
+						portfolioLinks.forEach(function (portfolioLink) {
+							portfolioLink.classList.remove("is-revealed");
+						});
+						link.classList.add("is-revealed");
+					});
+				});
+			}
+
 			var navigation = document.querySelector(".navbar.transparent .navbar-nav");
 			if (navigation) {
 				var updateNavHighlight = function () {
